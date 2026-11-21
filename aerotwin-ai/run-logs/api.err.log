@@ -1,0 +1,13 @@
+INFO:     Loading environment from '.env'
+INFO:     Started server process [18408]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:54105 - "WebSocket /ws/airport" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:54117 - "WebSocket /ws/airport" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:54124 - "WebSocket /ws/airport" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:54143 - "WebSocket /ws/airport" [accepted]
+INFO:     connection open

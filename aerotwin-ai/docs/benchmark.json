@@ -1,0 +1,8 @@
+{
+  "scenario": "Single local client, in-process ASGI, SQLite, 30 observations. WS includes command and durable commit.",
+  "tick_transitions_per_sec": 98662,
+  "REST_ms_median": 1.56,
+  "command_to_WS_ms_median": 98.969,
+  "frame_read_ms_median": 0.507,
+  "Linux_peak_RSS_MiB": 79.8
+}

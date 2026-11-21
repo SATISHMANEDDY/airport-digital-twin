@@ -1,0 +1,22 @@
+{
+  "label": "SIMULATED DATA",
+  "version": "surface-wait-1",
+  "rows": 9180,
+  "test_rows": 1388,
+  "median_baseline": {
+    "MAE_min": 7.576368876080692,
+    "RMSE_min": 9.176621090563206
+  },
+  "forest_test": {
+    "MAE_min": 1.8877691318491976,
+    "RMSE_min": 2.5133267602141443
+  },
+  "depth": 10,
+  "validation": {
+    "MAE_min": 1.9253918611523444,
+    "RMSE_min": 2.5217314003255513
+  },
+  "train_days": "0\u201369",
+  "validation_days": "70\u201384",
+  "test_days": "85\u201399"
+}
