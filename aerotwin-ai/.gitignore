@@ -10,3 +10,7 @@ __pycache__/
 .terraform/
 *.tfstate*
 *.tfplan
+
+# Runtime logs
+run-logs/
+*.log
